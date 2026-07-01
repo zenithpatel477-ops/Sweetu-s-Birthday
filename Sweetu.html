@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Smrutika ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1500&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#ff8fab;
+    font-family:'Dancing Script',cursive;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+/* --- CHANGED TO RECTANGLE HERE --- */
+.profile{
+    width:280px;            /* Width of the rectangle */
+    height:400px;           /* Height of the rectangle */
+    object-fit:cover;       /* Ensures the image doesn't warp */
+    border-radius:15px;     /* Set to 0 if you want sharp rectangle corners */
+    border:5px solid white;
+    margin:25px 0;
+    box-shadow:0 0 30px rgba(255,143,171,.8);
+}
+
+.wish{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.btn{
+    margin-top:25px;
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d8d;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.section-title{
+    color:#ff8fab;
+    margin-bottom:30px;
+    font-size:2rem;
+}
+
+.message-box{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    line-height:2;
+    max-width:900px;
+    margin:auto;
+}
+
+#timer{
+    font-size:2rem;
+    font-weight:bold;
+    color: #ff8fab;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+footer{
+    background:#020617;
+    padding:25px;
+    text-align:center;
+}
+
+.heart{
+    position:fixed;
+    font-size:20px;
+    pointer-events:none;
+    animation:float 6s linear forwards;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+
+.music-note{
+    font-size:50px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+@media(max-width:768px){
+.hero h1{
+    font-size:3rem;
+}
+.hero h2{
+    font-size:1.5rem;
+}
+/* --- ADJUST RECTANGLE FOR MOBILE SCREENS --- */
+.profile{
+    width:220px;
+    height:300px;
+}
+#timer{
+    font-size:1.4rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="hero-content">
+    <h1>Happy Birthday ❤️</h1>
+    <h2>My Dearest Smrutika</h2>
+
+    <img src="Smrutika..jpg" class="profile" alt="Birthday Girl">
+
+    <p class="wish">
+    Every moment spent with you becomes a beautiful memory.
+    Thank you for bringing happiness, love, care and endless smiles into my life.
+    Today is your special day and you deserve all the happiness in the world. 💖
+    </p>
+
+    <button class="btn" onclick="showMessage()">
+    Open My Heart 💌
+    </button>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">A Letter For You 💖</h2>
+<div class="message-box">
+    Dear Smrutika,
+    <br><br>
+    Happy Birthday to the most precious person in my life. ❤️
+    You are the reason behind countless smiles, beautiful memories and special moments.
+    Thank you for being with me through every happiness and every challenge.
+    I wish your life is filled with success, peace, good health and endless happiness.
+    May all your dreams come true and may your smile never fade.
+    <br><br>
+    I feel lucky every day because you are a part of my life.
+    <br><br>
+    Happy Birthday Once Again My Love ❤️
+    <br><br>
+    Forever Yours,<br>
+    Zenith 💚
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Why You Are Special ❤️</h2>
+<div class="cards">
+    <div class="card">😊 Your Cute Smile</div>
+    <div class="card">💖 Your Caring Nature</div>
+    <div class="card">🌸 Your Kind Heart</div>
+    <div class="card">✨ Your Beautiful Soul</div>
+    <div class="card">🥰 Your Presence</div>
+    <div class="card">❤️ Everything About You</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Your Favorite Song 🎵</h2>
+<div class="music-note">🎶</div>
+<p>
+You can add your girlfriend's favorite song here by embedding an audio player.
+</p>
+</section>
+
+<footer>
+Made with Infinite Love ❤️ By Zenith
+</footer>
+
+<script>
+function showMessage(){
+    alert(
+`Happy Birthday My Love ❤️
+
+You are the most beautiful chapter of my life.
+
+Thank you for all the smiles, memories and love.
+
+Forever Yours,
+Zenith 💚`
+    );
+}
+
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (15 + Math.random()*25) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,300);
+
+const startDate = new Date("2025-01-01");
+
+function updateTimer(){
+    const now = new Date();
+    const diff = now - startDate;
+    const days = Math.floor(diff/(1000*60*60*24));
+    
+    const timerEl = document.getElementById("timer");
+    if(timerEl) {
+        timerEl.innerHTML = days + " Days of Beautiful Memories ❤️";
+    }
+}
+
+updateTimer();
+setInterval(updateTimer,1000);
+</script>
+
+</body>
+</html>
